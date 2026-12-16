@@ -1,0 +1,10 @@
+What keyword is used to define a function in Python?|def
+What data type is returned by the input() function?|str
+Which built-in function returns the number of items in a list?|len
+What symbol is used for single-line comments in Python?|#
+What method removes leading and trailing whitespace from a string?|strip
+Which module in the Python standard library provides shuffling and random number generation?|random
+What boolean value is returned when comparing 5 == "5" in Python?|False
+What keyword is used to handle exceptions alongside try?|except
+Which data structure stores key-value pairs in Python?|dict
+What file mode opens a file for reading only?|r
